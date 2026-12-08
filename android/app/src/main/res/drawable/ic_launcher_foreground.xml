@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- A compact coin-and-wickets mark, kept inside the adaptive icon safe zone. -->
+    <path
+        android:fillColor="#9F641F"
+        android:pathData="M54,21 C72.225,21 87,35.775 87,54 C87,72.225 72.225,87 54,87 C35.775,87 21,72.225 21,54 C21,35.775 35.775,21 54,21 Z" />
+    <path
+        android:fillColor="#E8B542"
+        android:pathData="M54,24 C70.569,24 84,37.431 84,54 C84,70.569 70.569,84 54,84 C37.431,84 24,70.569 24,54 C24,37.431 37.431,24 54,24 Z" />
+    <path
+        android:fillColor="#F6D06A"
+        android:pathData="M54,27 C68.912,27 81,39.088 81,54 C81,68.912 68.912,81 54,81 C39.088,81 27,68.912 27,54 C27,39.088 39.088,27 54,27 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,32 C66.15,32 76,41.85 76,54 C76,66.15 66.15,76 54,76 C41.85,76 32,66.15 32,54 C32,41.85 41.85,32 54,32 Z"
+        android:strokeColor="#D59632"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="#155444"
+        android:pathData="M41,40 H67 V44 H41 Z M43.3,44 H47.5 V69 H43.3 Z M51.9,44 H56.1 V69 H51.9 Z M60.5,44 H64.7 V69 H60.5 Z" />
+    <path
+        android:fillColor="#D95F49"
+        android:pathData="M70,65 C72.761,65 75,67.239 75,70 C75,72.761 72.761,75 70,75 C67.239,75 65,72.761 65,70 C65,67.239 67.239,65 70,65 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M67,67 C69,69 71,71 73,73"
+        android:strokeColor="#FFE6CF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,35 C42,31 46,29 50,28"
+        android:strokeColor="#FFF1B5"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.4" />
+</vector>
